@@ -12,7 +12,7 @@ const projects = [
             "A real-time stock tracking application that displays stock prices, symbols and market information through dynamic JavaScript functionality.",
         technologies: ["HTML", "CSS", "JavaScript"],
         github: "https://github.com/my-self-deepak/stock-tracker",
-        demo: "#",
+        demo: "https://stock-tracker-8bkp.netlify.app/",
         icon: "📈"
     },
     {
